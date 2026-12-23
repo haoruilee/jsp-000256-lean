@@ -12,7 +12,8 @@ project:
   responsible_maintainers:
     - "Haorui Lee"
 classification:
-  arxiv: []
+  arxiv:
+    - "math.NT"
   msc2020:
     - "11D68"
     - "11A67"
@@ -22,34 +23,34 @@ sources:
     authors:
       - "M. N. Bleicher"
       - "P. Erdős"
-    year: 1976
-    venue: "J. Number Theory 8 (1976), 157–168"
     type: "paper"
-    relationship: "problem_origin"
+    relationship: "background"
+    note: "J. Number Theory 8 (1976), 157–168."
   - title: "On a problem of Bleicher and Erdős"
     authors:
       - "H. Yokota"
-    year: 1988
-    venue: "J. Number Theory 30 (1988), 198–207"
     type: "paper"
-    relationship: "related_result"
+    relationship: "background"
+    note: "J. Number Theory 30 (1988), 198–207."
   - title: "On further questions regarding unit fractions"
     authors:
       - "Y. P. Liu"
       - "M. Sawhney"
-    year: 2024
-    url: "https://arxiv.org/abs/2404.07113"
+    location: "https://arxiv.org/abs/2404.07113"
     type: "paper"
-    relationship: "proof_basis"
-    note: "Clean-room proof inspired by Section 3–4 (simplified to prime-only primorial modulus and S = N / (log N)^26)."
+    relationship: "adapts"
+    note: "2024; clean-room proof inspired by Section 3–4 (simplified to prime-only primorial modulus and S = N / (log N)^26)."
   - title: "Formal Conjectures: ErdosProblems/305.lean"
-    url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/305.lean"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/305.lean"
     type: "web discussion"
-    relationship: "statement_source"
+    relationship: "background"
     note: "Statement matched verbatim for Erdős Problem '#305'."
 automation:
   methods:
-    - "manual"
-    - "llm-assisted"
+    - method: "manual"
+      prompting_notes: "Human direction, mathematical review, and verification by Haorui Lee."
+    - method: "llm-assisted"
+      framework: "AI coding agents under human direction and independent verification"
+      prompting_notes: "Clean-room pure-Mathlib v4.36.0 proof with zero sorry, zero custom axioms, and zero native_decide."
 review:
   status: "self-checked"
