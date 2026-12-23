@@ -1,0 +1,55 @@
+version: "v0.4"
+project:
+  name: "JSP-000256: Erdős Problem #305 (Denominators of Egyptian Fractions)"
+  description: >-
+    Complete pure-Mathlib Lean 4 (v4.36.0) clean-room formalization of Erdős
+    Problem #305 (Bleicher–Erdős / Yokota upper bound D(b) ≤ C · b · (log b)^(1 + o(1))),
+    using a self-contained elementary Fourier-analytic proof for smooth-denominator
+    unit fraction representations (following the reduction strategy of Liu–Sawhney 2024).
+  authors:
+    - "Haorui Lee"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Haorui Lee"
+classification:
+  arxiv: []
+  msc2020:
+    - "11D68"
+    - "11A67"
+    - "11N05"
+sources:
+  - title: "Denominators of Egyptian fractions"
+    authors:
+      - "M. N. Bleicher"
+      - "P. Erdős"
+    year: 1976
+    venue: "J. Number Theory 8 (1976), 157–168"
+    type: "paper"
+    relationship: "problem_origin"
+  - title: "On a problem of Bleicher and Erdős"
+    authors:
+      - "H. Yokota"
+    year: 1988
+    venue: "J. Number Theory 30 (1988), 198–207"
+    type: "paper"
+    relationship: "related_result"
+  - title: "On further questions regarding unit fractions"
+    authors:
+      - "Y. P. Liu"
+      - "M. Sawhney"
+    year: 2024
+    url: "https://arxiv.org/abs/2404.07113"
+    type: "paper"
+    relationship: "proof_basis"
+    note: "Clean-room proof inspired by Section 3–4 (simplified to prime-only primorial modulus and S = N / (log N)^26)."
+  - title: "Formal Conjectures: ErdosProblems/305.lean"
+    url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/305.lean"
+    type: "web discussion"
+    relationship: "statement_source"
+    note: "Statement matched verbatim for Erdős Problem '#305'."
+automation:
+  methods:
+    - "manual"
+    - "llm-assisted"
+review:
+  status: "self-checked"
